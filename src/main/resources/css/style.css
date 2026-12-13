@@ -1,0 +1,40 @@
+.root {
+    -fx-background-color: #FAF6F0;
+    -fx-font-family: "Microsoft JhengHei", sans-serif;
+    -fx-font-size: 16px;
+}
+
+.title-label {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3E2723;
+}
+
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #3E2723;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px;
+}
+
+.button {
+    -fx-background-color: #C86D51;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #F97316;
+}
+
+.result-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3E2723;
+    -fx-padding: 8px 0 0 0;
+}
+
